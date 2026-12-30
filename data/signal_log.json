@@ -1,1 +1,19 @@
-[]
+[
+ {
+  "id": "ZECUSDT-202612300235",
+  "ticker": "ZEC",
+  "date": "2026-12-30",
+  "confidence": 29.9,
+  "win_prob": 41.9,
+  "price": 874.1,
+  "entry_lo": 817.702,
+  "entry_hi": 858.4566297898207,
+  "sl": 719.8908885044304,
+  "tp1": 1047.1825,
+  "tp2": 1220.73,
+  "rr1": 1.7692357152995555,
+  "outcome": null,
+  "outcome_date": null,
+  "outcome_price": null
+ }
+]
