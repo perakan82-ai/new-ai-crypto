@@ -12,8 +12,8 @@
   "tp1": 1047.1825,
   "tp2": 1220.73,
   "rr1": 1.7692357152995555,
-  "outcome": null,
-  "outcome_date": null,
-  "outcome_price": null
+  "outcome": "tp1",
+  "outcome_date": "2026-12-31",
+  "outcome_price": 1053.2
  }
 ]
